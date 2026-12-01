@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-11-29T21:33:18+00:00",
+  "last_updated": "2026-12-01T04:25:58+00:00",
   "history_from": "1990-01",
   "series": {
     "yield_curve": {
@@ -3569,8 +3569,8 @@
       "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610043401",
       "frequency": "monthly",
       "recession_signal": "The coincident indicator par excellence. Two consecutive negative monthly GDP prints is often the first real-time alarm for a recession call.",
-      "last_observation": "2026-08",
-      "last_value": 1.4835,
+      "last_observation": "2026-09",
+      "last_value": 1.3298,
       "data": [
         {
           "date": "1998-01",
@@ -4726,227 +4726,231 @@
         },
         {
           "date": "2022-01",
-          "value": 4.4646
+          "value": 4.4642
         },
         {
           "date": "2022-02",
-          "value": 5.4177
+          "value": 5.4485
         },
         {
           "date": "2022-03",
-          "value": 4.9335
+          "value": 4.9172
         },
         {
           "date": "2022-04",
-          "value": 6.0468
+          "value": 6.052
         },
         {
           "date": "2022-05",
-          "value": 6.5129
+          "value": 6.4995
         },
         {
           "date": "2022-06",
-          "value": 5.9571
+          "value": 5.9502
         },
         {
           "date": "2022-07",
-          "value": 5.3974
+          "value": 5.3736
         },
         {
           "date": "2022-08",
-          "value": 4.8317
+          "value": 4.827
         },
         {
           "date": "2022-09",
-          "value": 4.5593
+          "value": 4.5366
         },
         {
           "date": "2022-10",
-          "value": 3.5699
+          "value": 3.5453
         },
         {
           "date": "2022-11",
-          "value": 2.9749
+          "value": 3.0137
         },
         {
           "date": "2022-12",
-          "value": 2.2516
+          "value": 2.2886
         },
         {
           "date": "2023-01",
-          "value": 3.4862
+          "value": 3.5271
         },
         {
           "date": "2023-02",
-          "value": 2.7447
+          "value": 2.7409
         },
         {
           "date": "2023-03",
-          "value": 2.4408
+          "value": 2.5113
         },
         {
           "date": "2023-04",
-          "value": 2.4286
+          "value": 2.4469
         },
         {
           "date": "2023-05",
-          "value": 2.2154
+          "value": 2.3105
         },
         {
           "date": "2023-06",
-          "value": 1.6614
+          "value": 1.8254
         },
         {
           "date": "2023-07",
-          "value": 1.6246
+          "value": 1.7848
         },
         {
           "date": "2023-08",
-          "value": 1.369
+          "value": 1.4948
         },
         {
           "date": "2023-09",
-          "value": 1.1132
+          "value": 1.3034
         },
         {
           "date": "2023-10",
-          "value": 1.3324
+          "value": 1.4883
         },
         {
           "date": "2023-11",
-          "value": 1.7142
+          "value": 1.7751
         },
         {
           "date": "2023-12",
-          "value": 1.8857
+          "value": 1.9334
         },
         {
           "date": "2024-01",
-          "value": 1.1884
+          "value": 1.3871
         },
         {
           "date": "2024-02",
-          "value": 1.4547
+          "value": 1.6332
         },
         {
           "date": "2024-03",
-          "value": 1.1964
+          "value": 1.255
         },
         {
           "date": "2024-04",
-          "value": 1.5521
+          "value": 1.6762
         },
         {
           "date": "2024-05",
-          "value": 1.6785
+          "value": 1.6761
         },
         {
           "date": "2024-06",
-          "value": 2.0314
+          "value": 1.9656
         },
         {
           "date": "2024-07",
-          "value": 2.12
+          "value": 2.1089
         },
         {
           "date": "2024-08",
-          "value": 2.1932
+          "value": 2.3311
         },
         {
           "date": "2024-09",
-          "value": 2.5041
+          "value": 2.6681
         },
         {
           "date": "2024-10",
-          "value": 2.8193
+          "value": 3.0261
         },
         {
           "date": "2024-11",
-          "value": 2.3398
+          "value": 2.6655
         },
         {
           "date": "2024-12",
-          "value": 2.6735
+          "value": 3.0533
         },
         {
           "date": "2025-01",
-          "value": 2.9582
+          "value": 3.3179
         },
         {
           "date": "2025-02",
-          "value": 2.1784
+          "value": 2.7494
         },
         {
           "date": "2025-03",
-          "value": 2.3235
+          "value": 2.8248
         },
         {
           "date": "2025-04",
-          "value": 1.8694
+          "value": 2.3583
         },
         {
           "date": "2025-05",
-          "value": 1.5635
+          "value": 2.0402
         },
         {
           "date": "2025-06",
-          "value": 1.2754
+          "value": 1.7118
         },
         {
           "date": "2025-07",
-          "value": 1.7333
+          "value": 2.0186
         },
         {
           "date": "2025-08",
-          "value": 1.5492
+          "value": 1.6476
         },
         {
           "date": "2025-09",
-          "value": 1.522
+          "value": 1.595
         },
         {
           "date": "2025-10",
-          "value": 0.8066
+          "value": 0.9197
         },
         {
           "date": "2025-11",
-          "value": 1.1019
+          "value": 1.157
         },
         {
           "date": "2025-12",
-          "value": 1.0033
+          "value": 1.0054
         },
         {
           "date": "2026-01",
-          "value": 0.4328
+          "value": 0.3527
         },
         {
           "date": "2026-02",
-          "value": 0.754
+          "value": 0.5277
         },
         {
           "date": "2026-03",
-          "value": 0.4131
+          "value": 0.3795
         },
         {
           "date": "2026-04",
-          "value": 1.1367
+          "value": 1.089
         },
         {
           "date": "2026-05",
-          "value": 1.6367
+          "value": 1.7321
         },
         {
           "date": "2026-06",
-          "value": 2.0603
+          "value": 2.3063
         },
         {
           "date": "2026-07",
-          "value": 1.425
+          "value": 1.7634
         },
         {
           "date": "2026-08",
-          "value": 1.4835
+          "value": 1.9123
+        },
+        {
+          "date": "2026-09",
+          "value": 1.3298
         }
       ]
     },
