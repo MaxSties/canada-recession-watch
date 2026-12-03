@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-02T12:15:00+00:00",
+  "last_updated": "2026-12-03T16:17:56+00:00",
   "history_from": "1990-01",
   "series": {
     "yield_curve": {
@@ -10637,8 +10637,8 @@
       "source_url": "https://www.bankofcanada.ca/valet",
       "frequency": "monthly",
       "recession_signal": "Sharp declines in commodity prices pressure resource-sector employment and investment; historically correlated with Canadian slowdowns.",
-      "last_observation": "2026-10",
-      "last_value": 21.2923,
+      "last_observation": "2026-11",
+      "last_value": 13.5068,
       "data": [
         {
           "date": "1991-01",
@@ -12359,10 +12359,14 @@
         {
           "date": "2026-10",
           "value": 21.2923
+        },
+        {
+          "date": "2026-11",
+          "value": 13.5068
         }
       ],
       "auxiliary": {
-        "level_latest": 730.98
+        "level_latest": 692.21
       }
     },
     "cpi_headline": {
