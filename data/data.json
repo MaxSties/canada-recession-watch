@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-03T16:17:56+00:00",
+  "last_updated": "2026-12-04T21:48:41+00:00",
   "history_from": "1990-01",
   "series": {
     "yield_curve": {
@@ -1788,8 +1788,8 @@
       "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701",
       "frequency": "monthly",
       "recession_signal": "Rising unemployment is the classic coincident-to-lagging recession indicator. The Sahm rule (3-mo avg UR rising \u22650.5ppt above its trailing 12-mo low) has historically triggered early in recessions.",
-      "last_observation": "2026-10",
-      "last_value": 6.7,
+      "last_observation": "2026-11",
+      "last_value": 6.4,
       "data": [
         {
           "date": "1990-01",
@@ -3558,6 +3558,10 @@
         {
           "date": "2026-10",
           "value": 6.7
+        },
+        {
+          "date": "2026-11",
+          "value": 6.4
         }
       ]
     },
@@ -10638,7 +10642,7 @@
       "frequency": "monthly",
       "recession_signal": "Sharp declines in commodity prices pressure resource-sector employment and investment; historically correlated with Canadian slowdowns.",
       "last_observation": "2026-11",
-      "last_value": 13.5068,
+      "last_value": 13.4757,
       "data": [
         {
           "date": "1991-01",
@@ -12362,11 +12366,11 @@
         },
         {
           "date": "2026-11",
-          "value": 13.5068
+          "value": 13.4757
         }
       ],
       "auxiliary": {
-        "level_latest": 692.21
+        "level_latest": 692.02
       }
     },
     "cpi_headline": {
