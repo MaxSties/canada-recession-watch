@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-11T06:57:02+00:00",
+  "last_updated": "2026-12-12T06:55:27+00:00",
   "history_from": "1990-01",
   "series": {
     "yield_curve": {
@@ -6738,6 +6738,444 @@
           "value": 244.558
         }
       ]
+    },
+    "building_permits": {
+      "id": "building_permits",
+      "label": "Building permits, total value, Canada, SA",
+      "units": "billions of dollars (SA current)",
+      "source": "Statistics Canada (Table 34-10-0292)",
+      "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410029201",
+      "frequency": "monthly",
+      "recession_signal": "Leading indicator \u2014 building permits precede actual housing starts by ~1\u20132 months, leading broader residential investment.",
+      "last_observation": "2026-10",
+      "last_value": 13.6071,
+      "data": [
+        {
+          "date": "2018-01",
+          "value": 8.3326
+        },
+        {
+          "date": "2018-02",
+          "value": 8.3521
+        },
+        {
+          "date": "2018-03",
+          "value": 8.4202
+        },
+        {
+          "date": "2018-04",
+          "value": 8.1016
+        },
+        {
+          "date": "2018-05",
+          "value": 8.3549
+        },
+        {
+          "date": "2018-06",
+          "value": 8.4338
+        },
+        {
+          "date": "2018-07",
+          "value": 8.2754
+        },
+        {
+          "date": "2018-08",
+          "value": 7.9121
+        },
+        {
+          "date": "2018-09",
+          "value": 8.1646
+        },
+        {
+          "date": "2018-10",
+          "value": 8.2805
+        },
+        {
+          "date": "2018-11",
+          "value": 8.4615
+        },
+        {
+          "date": "2018-12",
+          "value": 8.6835
+        },
+        {
+          "date": "2019-01",
+          "value": 8.0655
+        },
+        {
+          "date": "2019-02",
+          "value": 7.9161
+        },
+        {
+          "date": "2019-03",
+          "value": 8.4292
+        },
+        {
+          "date": "2019-04",
+          "value": 9.3958
+        },
+        {
+          "date": "2019-05",
+          "value": 8.7317
+        },
+        {
+          "date": "2019-06",
+          "value": 8.2152
+        },
+        {
+          "date": "2019-07",
+          "value": 8.7111
+        },
+        {
+          "date": "2019-08",
+          "value": 9.2627
+        },
+        {
+          "date": "2019-09",
+          "value": 8.4364
+        },
+        {
+          "date": "2019-10",
+          "value": 8.6411
+        },
+        {
+          "date": "2019-11",
+          "value": 8.1173
+        },
+        {
+          "date": "2019-12",
+          "value": 8.9414
+        },
+        {
+          "date": "2020-01",
+          "value": 8.9769
+        },
+        {
+          "date": "2020-02",
+          "value": 8.3223
+        },
+        {
+          "date": "2020-03",
+          "value": 7.1813
+        },
+        {
+          "date": "2020-04",
+          "value": 5.9471
+        },
+        {
+          "date": "2020-05",
+          "value": 7.9089
+        },
+        {
+          "date": "2020-06",
+          "value": 8.0937
+        },
+        {
+          "date": "2020-07",
+          "value": 8.2496
+        },
+        {
+          "date": "2020-08",
+          "value": 8.3096
+        },
+        {
+          "date": "2020-09",
+          "value": 9.9038
+        },
+        {
+          "date": "2020-10",
+          "value": 9.1724
+        },
+        {
+          "date": "2020-11",
+          "value": 9.6057
+        },
+        {
+          "date": "2020-12",
+          "value": 9.3574
+        },
+        {
+          "date": "2021-01",
+          "value": 10.612
+        },
+        {
+          "date": "2021-02",
+          "value": 10.2652
+        },
+        {
+          "date": "2021-03",
+          "value": 10.7478
+        },
+        {
+          "date": "2021-04",
+          "value": 11.304
+        },
+        {
+          "date": "2021-05",
+          "value": 9.812
+        },
+        {
+          "date": "2021-06",
+          "value": 9.9515
+        },
+        {
+          "date": "2021-07",
+          "value": 10.1822
+        },
+        {
+          "date": "2021-08",
+          "value": 9.6875
+        },
+        {
+          "date": "2021-09",
+          "value": 10.5898
+        },
+        {
+          "date": "2021-10",
+          "value": 11.3292
+        },
+        {
+          "date": "2021-11",
+          "value": 11.2337
+        },
+        {
+          "date": "2021-12",
+          "value": 11.6562
+        },
+        {
+          "date": "2022-01",
+          "value": 10.801
+        },
+        {
+          "date": "2022-02",
+          "value": 12.1463
+        },
+        {
+          "date": "2022-03",
+          "value": 11.5824
+        },
+        {
+          "date": "2022-04",
+          "value": 12.2809
+        },
+        {
+          "date": "2022-05",
+          "value": 12.1361
+        },
+        {
+          "date": "2022-06",
+          "value": 11.7818
+        },
+        {
+          "date": "2022-07",
+          "value": 11.1155
+        },
+        {
+          "date": "2022-08",
+          "value": 12.1373
+        },
+        {
+          "date": "2022-09",
+          "value": 10.0808
+        },
+        {
+          "date": "2022-10",
+          "value": 9.9364
+        },
+        {
+          "date": "2022-11",
+          "value": 11.3964
+        },
+        {
+          "date": "2022-12",
+          "value": 11.2235
+        },
+        {
+          "date": "2023-01",
+          "value": 10.606
+        },
+        {
+          "date": "2023-02",
+          "value": 10.4469
+        },
+        {
+          "date": "2023-03",
+          "value": 11.9694
+        },
+        {
+          "date": "2023-04",
+          "value": 9.7557
+        },
+        {
+          "date": "2023-05",
+          "value": 11.1182
+        },
+        {
+          "date": "2023-06",
+          "value": 13.3667
+        },
+        {
+          "date": "2023-07",
+          "value": 11.5799
+        },
+        {
+          "date": "2023-08",
+          "value": 11.6582
+        },
+        {
+          "date": "2023-09",
+          "value": 11.6057
+        },
+        {
+          "date": "2023-10",
+          "value": 11.1835
+        },
+        {
+          "date": "2023-11",
+          "value": 11.6241
+        },
+        {
+          "date": "2023-12",
+          "value": 9.8765
+        },
+        {
+          "date": "2024-01",
+          "value": 10.7774
+        },
+        {
+          "date": "2024-02",
+          "value": 11.8477
+        },
+        {
+          "date": "2024-03",
+          "value": 11.0546
+        },
+        {
+          "date": "2024-04",
+          "value": 13.8286
+        },
+        {
+          "date": "2024-05",
+          "value": 12.1308
+        },
+        {
+          "date": "2024-06",
+          "value": 10.9506
+        },
+        {
+          "date": "2024-07",
+          "value": 12.5455
+        },
+        {
+          "date": "2024-08",
+          "value": 12.1582
+        },
+        {
+          "date": "2024-09",
+          "value": 13.3071
+        },
+        {
+          "date": "2024-10",
+          "value": 12.2889
+        },
+        {
+          "date": "2024-11",
+          "value": 12.3866
+        },
+        {
+          "date": "2024-12",
+          "value": 13.1004
+        },
+        {
+          "date": "2025-01",
+          "value": 12.4834
+        },
+        {
+          "date": "2025-02",
+          "value": 13.2131
+        },
+        {
+          "date": "2025-03",
+          "value": 12.4298
+        },
+        {
+          "date": "2025-04",
+          "value": 11.7785
+        },
+        {
+          "date": "2025-05",
+          "value": 12.9636
+        },
+        {
+          "date": "2025-06",
+          "value": 12.1606
+        },
+        {
+          "date": "2025-07",
+          "value": 12.0789
+        },
+        {
+          "date": "2025-08",
+          "value": 11.7201
+        },
+        {
+          "date": "2025-09",
+          "value": 12.1793
+        },
+        {
+          "date": "2025-10",
+          "value": 13.4181
+        },
+        {
+          "date": "2025-11",
+          "value": 12.3341
+        },
+        {
+          "date": "2025-12",
+          "value": 12.78
+        },
+        {
+          "date": "2026-01",
+          "value": 13.2538
+        },
+        {
+          "date": "2026-02",
+          "value": 12.2239
+        },
+        {
+          "date": "2026-03",
+          "value": 13.4793
+        },
+        {
+          "date": "2026-04",
+          "value": 12.9425
+        },
+        {
+          "date": "2026-05",
+          "value": 12.4721
+        },
+        {
+          "date": "2026-06",
+          "value": 14.8274
+        },
+        {
+          "date": "2026-07",
+          "value": 12.4796
+        },
+        {
+          "date": "2026-08",
+          "value": 13.5151
+        },
+        {
+          "date": "2026-09",
+          "value": 12.4869
+        },
+        {
+          "date": "2026-10",
+          "value": 13.6071
+        }
+      ],
+      "caveat": "Table 34-10-0292 only starts 2018-01. For pre-2018 history, splicing with legacy table 34-10-0008 would be required."
     },
     "vehicle_sales": {
       "id": "vehicle_sales",
@@ -18588,7 +19026,7 @@
     "unemployment": "ok",
     "monthly_gdp": "ok",
     "housing_starts": "ok",
-    "building_permits": "failed: HTTPError: 409 Client Error: Conflict for url: https://www150.statcan.gc.ca/t1/wds/rest/getDataFromCubePidCoordAndLatestNPeriods",
+    "building_permits": "ok",
     "vehicle_sales": "ok",
     "retail_sales": "ok",
     "bcpi": "ok",
