@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-16T22:02:35+00:00",
+  "last_updated": "2026-12-17T18:49:41+00:00",
   "history_from": "1990-01",
   "series": {
     "yield_curve": {
@@ -10654,7 +10654,7 @@
       "frequency": "monthly",
       "recession_signal": "Sharp declines in commodity prices pressure resource-sector employment and investment; historically correlated with Canadian slowdowns.",
       "last_observation": "2026-11",
-      "last_value": 13.4757,
+      "last_value": 13.4052,
       "data": [
         {
           "date": "1991-01",
@@ -12362,27 +12362,27 @@
         },
         {
           "date": "2026-07",
-          "value": 11.811
+          "value": 11.8094
         },
         {
           "date": "2026-08",
-          "value": 18.0242
+          "value": 17.9809
         },
         {
           "date": "2026-09",
-          "value": 23.3083
+          "value": 23.3215
         },
         {
           "date": "2026-10",
-          "value": 21.2923
+          "value": 21.2707
         },
         {
           "date": "2026-11",
-          "value": 13.4757
+          "value": 13.4052
         }
       ],
       "auxiliary": {
-        "level_latest": 692.02
+        "level_latest": 691.59
       }
     },
     "cpi_headline": {
