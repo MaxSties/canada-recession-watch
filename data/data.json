@@ -1,6 +1,6 @@
 {
   "schema_version": "1",
-  "last_updated": "2026-12-17T18:49:41+00:00",
+  "last_updated": "2026-12-18T18:38:45+00:00",
   "history_from": "1990-01",
   "series": {
     "yield_curve": {
@@ -8971,8 +8971,8 @@
       "source_url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010005601",
       "frequency": "monthly",
       "recession_signal": "Nominal retail sales YoY collapsing toward or below zero is a coincident signal of consumer demand weakness.",
-      "last_observation": "2026-09",
-      "last_value": 7.497,
+      "last_observation": "2026-10",
+      "last_value": 6.0877,
       "data": [
         {
           "date": "1992-01",
@@ -10632,15 +10632,19 @@
         },
         {
           "date": "2026-07",
-          "value": 5.0703
+          "value": 4.911
         },
         {
           "date": "2026-08",
-          "value": 5.5582
+          "value": 5.389
         },
         {
           "date": "2026-09",
-          "value": 7.497
+          "value": 7.2028
+        },
+        {
+          "date": "2026-10",
+          "value": 6.0877
         }
       ],
       "caveat": "Nominal, not deflated. Includes autos and gasoline. Spliced across a 2018-12 table transition; overlap disagreement is <1pp on YoY."
